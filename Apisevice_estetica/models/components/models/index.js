@@ -1,0 +1,1 @@
+const { sequeulize,DataTypes }= require('../dbconfig/')
